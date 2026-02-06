@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Val 💘</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 30px;
+      border-radius: 25px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+      max-width: 420px;
+      width: 90%;
+      backdrop-filter: blur(12px);
+      position: relative;
+    }
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+    button {
+      font-size: 1rem;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      position: relative;
+    }
+    .yes {
+      background: #fff;
+      color: #ff4f7b;
+      font-weight: bold;
+    }
+    .no {
+      background: rgba(255, 255, 255, 0.35);
+      color: #fff;
+      position: absolute;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+    #response {
+      margin-top: 25px;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>Amarachi 😏💖</h1>
+    <p>
+      Okay, listen… 👀<br /><br />
+      I tried to act cool, but my heart said <em>“abeg no lie”</em> 😌💘<br />
+      You’ve officially been stealing my smiles, my thoughts, and my attention.
+      <br /><br />
+      So tell me — will you be <strong>my Valentine</strong>? 🥰✨
+    </p>
+
+    <div style="position: relative; height: 80px;">
+      <button class="yes" onclick="sayYes()">Yes 💖</button>
+      <button class="no" id="noBtn">No 🙈</button>
+    </div>
+
+    <div id="response"></div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.random() * 250;
+      const y = Math.random() * 60;
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+    });
+
+    function sayYes() {
+      document.getElementById('response').innerHTML = `
+        Yesssss 😍🔥💃<br /><br />
+        Congratulations, Amarachi 💖<br />
+        You’re officially stuck with me this Valentine — no returns, no refunds 😌💘
+        <br /><br />
+        I can’t wait to spoil you 💐✨<br /><br />— <strong>Taiwo 💖</strong>
+      `;
+    }
+  </script>
+
+</body>
+</html>
